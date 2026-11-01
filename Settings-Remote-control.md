@@ -45,4 +45,4 @@ Actions you can give a button in the player: nothing, quick menu, channel list o
 
 ---
 
-← [Settings: Playback and buffering](Settings-Playback-and-buffering)  ·  [Home](Home)  ·  [Settings: Playlists and guide](Settings-Playlists-and-guide) →
+← [Settings: My media](Settings-My-media)  ·  [Home](Home)  ·  [Settings: Playlists and guide](Settings-Playlists-and-guide) →

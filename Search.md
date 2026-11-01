@@ -17,4 +17,4 @@ Movies and shows are searchable without opening **Movies** or **Shows** first: S
 
 ---
 
-← [Movies and shows](Movies-and-shows)  ·  [Home](Home)  ·  [Favorites, hiding and your own groups](Favorites-hiding-and-your-own-groups) →
+← [My media](My-media)  ·  [Home](Home)  ·  [Favorites, hiding and your own groups](Favorites-hiding-and-your-own-groups) →

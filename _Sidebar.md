@@ -16,6 +16,7 @@
 - [My teams](My-teams)
 - [Catch-up](Catch-up)
 - [Movies and shows](Movies-and-shows)
+- [My media](My-media)
 - [Search](Search)
 - [Favorites, hiding and your own groups](Favorites-hiding-and-your-own-groups)
 - [Reminders](Reminders)
@@ -26,6 +27,7 @@
 
 **Every setting**
 - [Settings: Playback and buffering](Settings-Playback-and-buffering)
+- [Settings: My media](Settings-My-media)
 - [Settings: Remote control](Settings-Remote-control)
 - [Settings: Playlists and guide](Settings-Playlists-and-guide)
 - [Settings: Groups, sorting, hidden](Settings-Groups-sorting-hidden)
