@@ -19,4 +19,4 @@ Your version, and new versions from GitHub.  See [Updates](Updates).
 
 ---
 
-← [Settings: Phone app](Settings-Phone-app)  ·  [Home](Home)  ·  [Settings: Diagnostics](Settings-Diagnostics) →
+← [Settings: Phone app and web editor](Settings-Phone-app-and-web-editor)  ·  [Home](Home)  ·  [Settings: Diagnostics](Settings-Diagnostics) →
