@@ -2,11 +2,13 @@
 
 *Every setting*
 
-Manage your own movie sources and preferences.  The [My media](My-media) screen keeps the movie shelves full-width; source setup stays here.
+Manage your own movie sources and preferences.  The [My media](My-media) screen keeps the movie shelves full-width; source setup stays here.  Movies only for now: TV shows, trailers and extras are left out.
+
+<p align="center"><a href="https://tivibro.app/view/#tv-set-my-media"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-my-media.png" width="70%" alt="Settings: My media"></a></p>
 
 | Settings > My media | Default | What it does |
 |---|---|---|
-| **Add media** | | Find a DLNA / UPnP server or enter a WebDAV address and login. |
+| **Add media** | | Find a DLNA / UPnP server, or enter the WebDAV address of your movies folder and its login.  One folder per movie, named like **Frozen (2013)**, matches best. |
 | **Edit on a computer** | | Open the web editor to type source logins on a computer. |
 | **TMDB API token** | Not set | Your own TMDB API key or Read Access Token.  Enter it on the TV or paste it in the web editor.  Settings and the editor show when a token is saved.  Select it to replace it, or leave the editor field blank to keep it. |
 | **Sort movies by** | **Name (A–Z)** | Name, release date (newest first), or date added (newest first).  All movies and Favorites follow this choice; Continue watching stays ordered by recent playback.  Rescans preserve the date first added. |

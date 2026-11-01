@@ -4,7 +4,7 @@
 
 Two different ways to use a phone with TiviBro, on one page.  Each works without the other: the phone app doesn't need the web editor switched on.
 
-- **The TiviBro phone app** (Android) is a remote with the guide, Movies and Shows.  Pair it once with **Pair the TiviBro app…**: that QR code is scanned inside the app, not with the phone's camera.
+- **The TiviBro phone app** (Android) is a remote with the guide, Movies, Shows and My media.  Pair it once with **Pair the TiviBro app…**: that QR code is scanned inside the app, not with the phone's camera.
 - **The web editor** works in any browser, for bigger jobs: groups, channels, Smart clean-up, guide matching and backups.  **Open it in a phone's browser (QR code)** is for the phone's camera.  The phone app opens the editor by itself (**Edit channels**), so the switch below is only needed for a browser.
 
 In release builds, where the phone app isn't offered yet, this page is called **Web editor**.
