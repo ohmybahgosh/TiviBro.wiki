@@ -13,6 +13,7 @@
 - [Watching fullscreen](Watching-fullscreen)
 - [Other versions of a channel](Other-versions-of-a-channel)
 - [Event channels: pay-per-view and sports passes](Event-channels-pay-per-view-and-sports-passes)
+- [My teams](My-teams)
 - [Catch-up](Catch-up)
 - [Movies and shows](Movies-and-shows)
 - [Search](Search)
