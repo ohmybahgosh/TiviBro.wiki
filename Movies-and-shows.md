@@ -2,7 +2,7 @@
 
 *On the TV*
 
-If your Xtream provider offers video on demand, **Movies** and **Shows** appear in the menu.
+If your provider offers video on demand, **Movies** and **Shows** appear in the menu.  With an Xtream Codes login they come from the provider's movie and series lists.  With an M3U link they come from the list itself: its films (links to `/movie/` or to a video file) go to **Movies**, and its episodes (links to `/series/`, or named like "Show S01 E02") are gathered into shows in **Shows**, by season, instead of filling the channel list.  The list's groups become the categories.  The network helper keeps them on the TV, so a list with hundreds of thousands of titles still fits.
 
 - Categories on the left (**Continue watching**, **My list**, **All movies**, then your provider's), titles in the middle, details and poster on the right.
 - **OK** plays a movie or opens a show's seasons and episodes.  **Hold OK** adds a title to **My list**.
