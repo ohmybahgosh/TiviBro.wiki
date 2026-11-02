@@ -55,4 +55,4 @@ Playback contacts servers you add and their playback servers.  Fetching details 
 
 ---
 
-← [Movies and shows](Movies-and-shows)  ·  [Home](Home)  ·  [Search](Search) →
+← [Movies on now](Movies-on-now)  ·  [Home](Home)  ·  [Search](Search) →

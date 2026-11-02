@@ -11,6 +11,7 @@ Colours, sizes and what's on screen.  Every change shows straight away.
 
 | Setting | Choices | What it does |
 |---|---|---|
+| **Theme** | **Your own mix** · Black and white · Tokyo Night · Dracula · Nord · Gruvbox · Catppuccin Mocha · Solarized Dark · One Dark · Rosé Pine · Everforest · Kanagawa · Monokai | Every colour at once, from the popular editor and desktop themes.  *Black and white* is true black with white focus.  With a theme on, the accent and background below give way to it; *Your own mix* brings them back. |
 | **Accent color** | **Electric blue** · Cyan · Violet · Lavender · Pink · Mint · Teal · Lime · Amber · Ember · Red · White · Custom | The colour of whatever is focused, and of progress bars.  A swatch shows it beside the name. |
 | **Custom hue** *(Custom only)* | 0° to 350°, **210°** | Around the colour wheel: red, yellow, green, cyan, blue, magenta. |
 | **Custom brightness** *(Custom only)* | Deep · Rich · **Normal** · Light · Pastel | How light the custom accent is. |

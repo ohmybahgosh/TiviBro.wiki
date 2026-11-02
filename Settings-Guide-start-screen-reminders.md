@@ -20,6 +20,8 @@ How the guide looks and behaves, which screen TiviBro opens on, and reminders.
 | **Channel names in the guide** | **On** · Off | Off shows logos only, leaving more room for programmes. |
 | **Two-line channel names** | On · **Off** | Long channel names wrap instead of being cut off. |
 | **Mark catch-up channels** | **On** · Off | Shows **↺** on channels and programmes you can replay. |
+| **Movie details from TMDB** | **On** · Off | With a TMDB token: posters and details for movies in the guide, the **Movie** tag, and the [Movies on now](Movies-on-now) group.  Only programme titles go to TMDB. |
+| **TMDB API token** | Not set | The same token as in Settings > My media: add, **Test TMDB token**, or remove it here too. |
 | **Watchlist ›** | | Shows, teams and names to look for in the guide; see [Watchlist](Watchlist).  Inside: **Add a show, team or name…**, **Look ahead** (6 hours · 12 hours · **24 hours** · 2 days), **When something is found** (**Set a reminder** · Just tell me), your words, and everything coming up. |
 | **Remind me before start** | At start · 1 min · **2 min** · 5 min · 10 min | How early a reminder comes up. |
 | **When a reminder starts** | **Ask me** · Switch to the channel | *Ask me* shows **Watch** or **Dismiss**; *Switch* changes channel by itself. |
