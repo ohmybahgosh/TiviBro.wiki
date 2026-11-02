@@ -11,6 +11,9 @@ A 4-digit PIN for blocked channels and groups, and optionally for Settings.  See
 
 | Setting | Choices | What it does |
 |---|---|---|
+| **Hide adult channels** | On · Off | Content filter: channels and groups with adult words in their names, in several languages, and those the provider marks adult, are left out of everything.  No PIN needed.  On for a new TV (the set-up tour asks). |
+| **Add a word or call sign…** | | Content filter: every channel and group with that whole word in its name.  Each word, and each channel or group hidden with the filter, is listed with **Remove**. |
+| **Left out of this playlist** | | How many channels and groups the filter takes out. |
 | **Set a PIN** / **Change PIN** | | Choose a 4-digit PIN (typed twice).  Changing it asks for the current one first.  Type with the number keys, or pick each digit with **▲ ▼**. |
 | **PIN required for** | **Blocked channels** · Settings · Both | What the PIN guards. |
 | **Stay unlocked until the app restarts** | **On** · Off | On: after the PIN once, it isn't asked again until TiviBro restarts.  Off: asked every time. |

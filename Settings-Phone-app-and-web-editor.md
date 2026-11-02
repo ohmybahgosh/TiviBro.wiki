@@ -37,7 +37,13 @@ The TiviBro app for Android is a remote and a second screen for this TV.  Pair a
 - **Movies** and **Shows**: the TV's own lists (its languages, hidden categories and PIN) as posters.  Search, pick a category, and open a title: **Resume on TV**, **From the start**, or a show's season and episode.
 - **Settings**: every page of TiviBro's Settings on the TV, the same switches and choices, changed on the TV at once.  Buttons (like **Reload channels now**) run on the TV, and a box they open can be typed into from the phone.  When the TV's Settings are locked with a PIN, the phone asks for it.
 - **Edit channels**: the [web editor](Turning-on-the-web-editor) full screen, already signed in.
-- **Backups** (in the **⋮** menu of each TV): **Back up now**, and a backup every week on its own while TiviBro is open on the TV and the phone is on your Wi-Fi.  Backups stay on the phone, encrypted.  Put one back on this TV or another paired TV, or **Save a copy as a file** with a passphrase, which the web editor's Backup and restore can restore on any TV.
+- **Backups** (in the **⋮** menu of each TV): **Back up now**, and a backup every week on its own while TiviBro is open on the TV and the phone is on your Wi-Fi.  Backups stay on the phone, encrypted.  Put one back on this TV or another paired TV, or **Save a copy as a file** with a passphrase, which the web editor's Backup and restore can restore on any TV.  The newest 8 automatic backups are kept; named, copied and edited ones stay until you delete them.
+- **Working on backups without the TV** (each backup's **⋮** menu).  Every one of these makes a new backup and leaves the one you started from alone:
+  - **Edit channels on the phone** opens the web editor on the phone with that backup: groups, names, hiding, Smart clean-up and guide matches, with draft history.  **Save** keeps your changes; leaving asks whether to **Keep** them as a new backup.  It uses the channel list the phone kept the last time you opened **Edit channels** with that TV, so open it with the TV once first.  Adding playlists, guide sources and My media still need the TV.
+  - **Change settings**: start screen, text size, guide row size, clock, channel numbers, closed captions, hiding adult channels and more.
+  - **Name it**, **Duplicate**, and **Add playlists from another backup** (the playlists, with their edits, that this one doesn't have).
+  - **Delete** asks twice.
+  - Then **Restore** the new backup on the TV when you're ready.
 - **Add a playlist from a link**: in your provider's email or message, choose **Share**, then **TiviBro**.  The app says what it found (the password stays hidden), you pick the TV, and the TV checks the login and loads the channels.
 
 The app also turns the TV on (Wake-on-LAN) and has a Quick Settings tile that opens TiviBro on the TV.
