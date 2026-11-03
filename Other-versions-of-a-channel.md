@@ -22,4 +22,4 @@ Many playlists carry the same channel several times: in Full HD, HD and SD, in t
 
 ---
 
-← [Watching fullscreen](Watching-fullscreen)  ·  [Home](Home)  ·  [Event channels: pay-per-view and sports passes](Event-channels-pay-per-view-and-sports-passes) →
+← [Sound the TV can't play](Sound-the-TV-cant-play)  ·  [Home](Home)  ·  [Event channels: pay-per-view and sports passes](Event-channels-pay-per-view-and-sports-passes) →

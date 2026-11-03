@@ -60,9 +60,9 @@ It tries hard never to just stop:
 - **Dolby Vision** plays through the TV's own player, which switches the screen into Dolby Vision itself.
 - **HDR10 and HLG** stay on TiviBro's built-in player by default, for its steadier buffering.  If HDR pictures look grey or washed out, set **Settings > Playback > HDR and Dolby Vision** to *TV player for all HDR*.
 - **HEVC, AV1, AAC, Dolby Digital (AC-3) and Dolby Digital Plus (E-AC-3, Atmos)** play on webOS 6 and later TVs.  Anything the built-in player can't decode moves to the TV's player automatically.
-- **DTS:** LG TVs from 2020, 2021 and 2022 (including the C1 and C2) can't play DTS sound.  TiviBro warns you when a movie only has DTS, so pick another audio track under **Options** if there is one.
+- **DTS, Dolby TrueHD and FLAC surround:** some sound the TV can't play at all.  TiviBro converts it for you, see [Sound the TV can't play](Sound-the-TV-cant-play).
 - **Settings > Updates, about and diagnostics > What this TV can play** lists every format and which player handles it on your TV.
 
 ---
 
-← [Groups and the menu](Groups-and-the-menu)  ·  [Home](Home)  ·  [Other versions of a channel](Other-versions-of-a-channel) →
+← [Groups and the menu](Groups-and-the-menu)  ·  [Home](Home)  ·  [Sound the TV can't play](Sound-the-TV-cant-play) →

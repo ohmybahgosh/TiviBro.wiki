@@ -40,9 +40,9 @@ Your version, new versions from GitHub, and finding out what's wrong.  See [Upda
 | **View network helper log** | | Every request the helper made: status, time, size, and the network error if any. |
 | **Detailed logging** | On · **Off** | Also logs every request and buffer event.  Turn it on while chasing a problem.  It stays on until you turn it off. |
 | **Clear log** | | Empties the log. |
-| **What this TV can play ›** | | Every video, HDR and sound format, and which player handles it on this TV.  It combines the TV's own answers with what LG TVs are known to do (Dolby Vision and DTS aren't always reported correctly). |
+| **What this TV can play ›** | | Every video, HDR and sound format, and which player handles it on this TV.  It combines the TV's own answers with what LG TVs are known to do (Dolby Vision and DTS aren't always reported correctly).  **Converted sound** says which formats the audio converter turns into Dolby Digital on this TV, and **Audio converter** whether it is there. |
 | **Playing now** | (information) | The current stream's format and player. |
-| **Status** | (information) | The network helper, where TiviBro stores things, the network setting, your TiviBro version, the browser engine, how many channels are loaded, and the command for debugging from a computer. |
+| **Status** | (information) | The network helper, where TiviBro stores things, the network setting, the audio converter, your TiviBro version, the browser engine, how many channels are loaded, and the command for debugging from a computer. |
 | **Storage** | (information) | Where TiviBro keeps playlists, guides and movie and show lists on the TV, and how much room is left there.  It picks the TV's storage that survives updates and has the most room (app storage on recent LG TVs, not the smaller user data), and keeps it readable by TiviBro only. |
 
 Logs always mask usernames and passwords.
