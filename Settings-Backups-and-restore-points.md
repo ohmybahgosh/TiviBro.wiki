@@ -4,6 +4,8 @@
 
 Two kinds of safety net, on one page.
 
+<p align="center"><a href="https://tivibro.app/view/#tv-set-backups"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-backups.png" width="60%" alt="Backups and restore points"></a></p>
+
 - **A backup** holds everything: playlists with their logins, groups, favorites, names, guide matches and settings.  It lives off the TV: in the TiviBro phone app, or as a locked file from the web editor (or the phone app).
 - **A restore point** lives on this TV and puts back your channel edits for this playlist: groups, hidden items, names and guide matches.  Your playlists and logins stay as they are.
 

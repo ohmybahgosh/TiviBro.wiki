@@ -4,7 +4,7 @@
 
 How reminders behave, the [watchlist](Watchlist), and every reminder waiting to come up.
 
-<p align="center"><a href="https://tivibro.app/view/#tv-set-guide-2"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-guide-2.png" width="60%" alt="Reminders"></a></p>
+<p align="center"><a href="https://tivibro.app/view/#tv-set-reminders"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-reminders.png" width="60%" alt="Reminders and watchlist, with Coming up"></a></p>
 
 | Setting | Choices | What it does |
 |---|---|---|

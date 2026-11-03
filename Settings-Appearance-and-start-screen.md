@@ -5,8 +5,8 @@
 Which screen TiviBro opens on, how the guide looks, colours, sizes and what's on screen.  Every change shows straight away.
 
 <p align="center">
-  <a href="https://tivibro.app/view/#tv-set-guide"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-guide.png" width="32%" alt="Start screen and the guide"></a>
-  <a href="https://tivibro.app/view/#tv-set-look"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-look.png" width="32%" alt="Colours and text"></a>
+  <a href="https://tivibro.app/view/#tv-set-look"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-look.png" width="32%" alt="Start screen and the guide"></a>
+  <a href="https://tivibro.app/view/#tv-set-look-2"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-look-2.png" width="32%" alt="Colours and text"></a>
   <a href="https://tivibro.app/view/#tv-settings-look"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-settings-look.png" width="32%" alt="Changing the accent colour"></a>
 </p>
 

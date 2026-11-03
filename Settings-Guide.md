@@ -15,7 +15,10 @@ A channel that will never have a guide (a radio stream, a camera, an event slot)
 
 With public guides on, if the provider guide fails, the guide status says it is checking public guides.  Once they supply current matching listings, it says **Provider guide unavailable; using public guides.**  If they supply none, it says so instead.  If the guide TiviBro already had is still there, it says it is **using the saved guide**.  The original error stays in the guide's details.
 
-<p align="center"><a href="https://tivibro.app/view/#tv-set-playlist-2"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-playlist-2.png" width="60%" alt="A playlist's guide settings"></a></p>
+<p align="center">
+  <a href="https://tivibro.app/view/#tv-set-guide"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-guide.png" width="49%" alt="How your guide is built"></a>
+  <a href="https://tivibro.app/view/#tv-set-guide-2"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-guide-2.png" width="49%" alt="Guide settings, further down"></a>
+</p>
 
 | Setting | Choices | What it does |
 |---|---|---|

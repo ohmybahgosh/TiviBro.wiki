@@ -31,7 +31,10 @@ The pages follow the TV's Settings: **Overview**, **Playlists**, **Guide**, **Ch
   <a href="https://tivibro.app/view/#tv-set-editor-on"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-editor-on.png" width="60%" alt="The address and password on the TV"></a>
 </p>
 
-<p align="center"><a href="https://tivibro.app/view/#editor-overview"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-overview.png" width="100%" alt="Web editor overview"></a></p>
+<p align="center">
+  <a href="https://tivibro.app/view/#editor-overview"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-overview.png" width="49%" alt="Web editor overview"></a>
+  <a href="https://tivibro.app/view/#editor-steps"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-steps.png" width="49%" alt="Clean up your guide in five steps"></a>
+</p>
 
 The **Overview** shows how many channels and groups are on the TV, guide coverage, **Smart suggestions**, and **Clean up your guide in five steps**: hide the groups you never watch, clean up channel and group names, make favorites and your own groups, get a guide for every channel, and download a backup.
 

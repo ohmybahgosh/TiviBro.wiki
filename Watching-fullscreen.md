@@ -5,10 +5,15 @@
 - **▲ ▼** or **CH + / CH −** change channel.  An info bar shows the channel, what's on now and next, and how far into the programme you are.
 - **▶** shows the full programme info.  **Yellow** jumps back to the last channel.  **Green** goes back to the TV guide.
 - **Hold OK** (or **OK > Channel guide**) lays the channel guide over the video: the group's channels with what's on now.  **OK** on another channel switches to it and keeps the channel guide open so you can keep browsing; **OK** on the channel that's already playing closes it.  **◀ ▶** change group.
-- **OK** opens the **quick menu**: Channel guide, From start (catch-up channels), Favorite, TV guide, Other versions (when the channel has them), Captions, Picture size, Sleep timer, Stream info and Reconnect.
+- **OK** opens the **quick menu**: Channel guide, From start (catch-up channels), Favorite, TV guide, Other versions (when the channel has them), Captions, Aspect, Sleep timer, Stream info and Reconnect.
 - **Closed captions**: **Captions** in the quick menu turns them on or off for every channel, like a TV's CC button (also **Settings > Playback > Closed captions**, with a caption size).  They show in fullscreen when the channel sends them, which most US channels do.  Not with the TV player (Settings > Playback > Player engine); **Stream info** says whether this channel has captions.  Pick which buttons appear under **Settings > Remote and buttons > Quick menu buttons**.
-- **Red** opens options for the channel: favorite, copy to group, other versions, watch from start, catch-up, rename, assign guide, hide, picture size and sleep timer.  **Hold OK** opens the channel guide over the video.
-- **Stream info** (quick menu) shows the channel, how much is buffered, the player in use, the picture size, the bitrate and catch-up, updating while it's open, with the buffer gauge at the top right.  Any button can open it: **Stream info and buffer** under **Settings > Remote and buttons**.  **Sleep timer** stops playback after 15 minutes to 2 hours.  **Picture** sets Normal, Stretch or Zoom for this channel, or for all of them.
+- **Red** opens options for the channel: favorite, copy to group, other versions, watch from start, catch-up, rename, assign guide, hide, aspect and sleep timer.  **Hold OK** opens the channel guide over the video.
+- **Stream info** (quick menu) shows the channel, how much is buffered, the player in use, the picture's resolution, the bitrate and catch-up, updating while it's open, with the buffer gauge at the top right.  Any button can open it: **Stream info and buffer** under **Settings > Remote and buttons**.  **Sleep timer** stops playback after 15 minutes to 2 hours.  **Aspect** sets the shape of the picture for this channel (or this movie or episode), or for all of them:
+  - *Original*: the picture's own shape.  *Fill*: stretched to fill the screen.  *Zoom*: fills the screen, edges cropped.
+  - *4:3*: shown 4:3 with bars at the sides.  *16:9*: for a 16:9 picture squashed into 4:3, which some channels send.
+  - *21:9*: a 2.35:1 film with black bars above and below fills the screen; the sides are cropped.
+  - *4:3 to 16:9*: a 4:3 picture, or a 4:3 picture with black bars at the sides, stretched out to fill a 16:9 screen.
+  - Each channel, movie and episode remembers its own choice; **Use this aspect for everything** makes it the default.  The shapes past Zoom need the picture to be scaled by TiviBro; with the TV player (Stream info says which player is in use) some TVs keep the picture as it was, and the menu says so.
 
 <p align="center"><a href="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/zap.mp4"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/zap.gif" width="100%" alt="Changing channels, info and the quick menu"></a></p>
 <p align="center"><sub><a href="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/zap.mp4">Watch the MP4</a></sub></p>
@@ -23,9 +28,9 @@
 </p>
 </details>
 
-The options menu, stream info, sleep timer and picture size:
+The options menu, stream info, sleep timer and aspect:
 
-<p align="center"><a href="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/options.mp4"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/options.gif" width="100%" alt="Options, stream info, sleep timer and picture size"></a></p>
+<p align="center"><a href="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/options.mp4"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/options.gif" width="100%" alt="Options, stream info, sleep timer and aspect"></a></p>
 <p align="center"><sub><a href="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/options.mp4">Watch the MP4</a></sub></p>
 
 <details>
@@ -34,7 +39,7 @@ The options menu, stream info, sleep timer and picture size:
   <a href="https://tivibro.app/view/#tv-options"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-options.png" width="49%" alt="Options (Red)"></a>
   <a href="https://tivibro.app/view/#tv-stream-info"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-stream-info.png" width="49%" alt="Stream info"></a>
   <a href="https://tivibro.app/view/#tv-sleep"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-sleep.png" width="49%" alt="Sleep timer"></a>
-  <a href="https://tivibro.app/view/#tv-picture"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-picture.png" width="49%" alt="Picture size"></a>
+  <a href="https://tivibro.app/view/#tv-aspect"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-aspect.png" width="49%" alt="Aspect"></a>
 </p>
 </details>
 

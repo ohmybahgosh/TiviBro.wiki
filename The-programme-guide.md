@@ -28,7 +28,8 @@ M3U playlists can use the guide address inside the playlist.
 **Ignore.**  Radio stations, cameras and 24/7 loops never have a guide.  **Ignore** on a row, or tick several and press **Ignore for the guide**, and they move to the **Ignored** tab: they leave every other tab, the counts and Smart match, public fill-in skips them, and the TV stops saying "No guide information" for them.  **Look for a guide again**, in the Ignored tab, undoes it.  On the TV it's **Hold OK > No guide for this channel** (and **Look for a guide again**), and **Settings > Guide > Channels with no guide wanted** lists them.
 
 <p align="center">
-  <a href="https://tivibro.app/view/#editor-guide"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-guide.png" width="100%" alt="The guide page"></a>
+  <a href="https://tivibro.app/view/#editor-guide"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-guide.png" width="49%" alt="The guide page"></a>
+  <a href="https://tivibro.app/view/#editor-guide-ignored"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-guide-ignored.png" width="49%" alt="Matching, with the Ignored tab"></a>
   <a href="https://tivibro.app/view/#editor-guide-progress"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-guide-progress.png" width="49%" alt="Guide download progress"></a>
   <a href="https://tivibro.app/view/#editor-smart-match"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/editor-smart-match.png" width="49%" alt="Smart match"></a>
 </p>

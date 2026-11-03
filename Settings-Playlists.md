@@ -10,8 +10,9 @@ On a row with a choice, **◀ ▶** change it (with the Magic Remote, click the 
 Your playlists and how often their channel lists reload.  **OK** on a playlist opens its page.  The guide, names and channels of the playlist in use have their own sections: [Guide](Settings-Guide), [Channel and group names](Settings-Channel-and-group-names) and [Channels and groups](Settings-Channels-and-groups).
 
 <p align="center">
-  <a href="https://tivibro.app/view/#tv-set-playlists"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-playlists.png" width="49%" alt="Playlists"></a>
-  <a href="https://tivibro.app/view/#tv-set-playlist"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-playlist.png" width="49%" alt="A playlist's page"></a>
+  <a href="https://tivibro.app/view/#tv-set-playlists"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-playlists.png" width="32%" alt="Playlists"></a>
+  <a href="https://tivibro.app/view/#tv-set-playlist"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-playlist.png" width="32%" alt="A playlist's page"></a>
+  <a href="https://tivibro.app/view/#tv-set-playlist-2"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-set-playlist-2.png" width="32%" alt="A playlist's guide settings"></a>
 </p>
 
 | Setting | Choices | What it does |
