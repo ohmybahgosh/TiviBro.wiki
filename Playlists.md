@@ -10,4 +10,4 @@ Add Xtream Codes or M3U playlists (or paste the provider's **Full link** and let
 
 ---
 
-← [The programme guide](The-programme-guide)  ·  [Home](Home)  ·  [Backup and restore](Backup-and-restore) →
+← [Reminders and watchlist](Reminders-and-watchlist)  ·  [Home](Home)  ·  [My media in the editor](My-media-in-the-editor) →

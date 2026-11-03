@@ -11,7 +11,6 @@ Colours, sizes and what's on screen.  Every change shows straight away.
 
 | Setting | Choices | What it does |
 |---|---|---|
-| **Theme** | **Your own mix** · Black and white · Tokyo Night · Dracula · Nord · Gruvbox · Catppuccin Mocha · Solarized Dark · One Dark · Rosé Pine · Everforest · Kanagawa · Monokai | Every colour at once, from the popular editor and desktop themes.  *Black and white* is true black with white focus.  With a theme on, the accent and background below give way to it; *Your own mix* brings them back. |
 | **Accent color** | **Electric blue** · Cyan · Violet · Lavender · Pink · Mint · Teal · Lime · Amber · Ember · Red · White · Custom | The colour of whatever is focused, and of progress bars.  A swatch shows it beside the name. |
 | **Custom hue** *(Custom only)* | 0° to 350°, **210°** | Around the colour wheel: red, yellow, green, cyan, blue, magenta. |
 | **Custom brightness** *(Custom only)* | Deep · Rich · **Normal** · Light · Pastel | How light the custom accent is. |
@@ -25,10 +24,9 @@ Colours, sizes and what's on screen.  Every change shows straight away.
 | **Logo library status** *(library on)* | | How many names it has, and for which countries. |
 | **Show clock** | **On** · Off | The clock in the top right corner. |
 | **Show the date with the clock** | On · **Off** | Adds the date beside the time. |
-| **Numbers** | **TV font** · Even width · Fixed width, slashed zero | Even width gives every digit the same width, so channel numbers and times line up and the buffer info stays steady.  Fixed width also crosses the zero. |
 | **Show channel numbers** | **On** · Off | Numbers beside channel names in lists and the guide. |
 | **Info panel stays for** | 3 s · **5 s** · 8 s · 12 s | How long the info panel stays up in fullscreen. |
-| **Press Back twice to exit** | **On** · Off | Back to the groups on the home screen (or the first screen) shows **Press Back again to exit**; a second **Back** asks **Do you want to exit?** (the TV's own question on webOS 6 and later, TiviBro's on older TVs) and you choose to exit or stay.  Off: Back on the menu bar asks at once. |
+| **Press Back twice to exit** | **On** · Off | Back to the groups on the home screen (or the first screen) shows **Press Back again to exit**; a second **Back** closes TiviBro.  Off: Back on the menu bar closes it at once. |
 
 ---
 

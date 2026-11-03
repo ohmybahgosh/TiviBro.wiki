@@ -21,4 +21,4 @@ Set a PIN under **Settings > Parental controls**, then **Hold OK** on any channe
 
 ---
 
-← [Updates](Updates)  ·  [Home](Home)  ·  [Settings: Playback and buffering](Settings-Playback-and-buffering) →
+← [Updates](Updates)  ·  [Home](Home)  ·  [Settings: Playlists](Settings-Playlists) →

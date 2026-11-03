@@ -13,7 +13,7 @@ Between games the group stays, empty, and says when the next one is: "No games o
 
 For now it covers the main North American leagues only: NFL, NBA, NHL, MLB, WNBA and MLS.  College, junior and minor league teams, and other countries' leagues, aren't in it yet.
 
-Choose your teams in **Settings > Groups, sorting, hidden > My teams**.  It lists the leagues in your playlist (NFL, NBA, NHL, MLB, WNBA, MLS); open one and switch on your teams.  Teams with their own channel say so.  Or **hold OK** on a team's channel and choose **Follow the Detroit Red Wings** (in the phone app: press and hold the channel).  Your teams are kept in the settings, so they stay when you switch playlists.
+Choose your teams in **Settings > Channels and groups > My teams**.  It lists the leagues in your playlist (NFL, NBA, NHL, MLB, WNBA, MLS); open one and switch on your teams.  Teams with their own channel say so.  Or **hold OK** on a team's channel and choose **Follow the Detroit Red Wings** (in the phone app: press and hold the channel).  Your teams are kept in the settings, so they stay when you switch playlists.
 
 **Remind me before their games** (off at first) sets reminders for their games the way the [watchlist](Watchlist) does.  Unfollowing a team takes its reminders with it.
 
