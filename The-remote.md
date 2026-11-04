@@ -24,7 +24,7 @@ TiviBro works with the standard LG remote and the Magic Remote.  With the Magic 
 
 A few things work the way you would guess from other TV apps:
 
-- Channel lists wrap around: **▲** on the first channel goes to the last, and **▼** on the last goes back to the first.  In the guide and in the group lists, **▼** on the last row goes back to the first, and **▲** on the first row stays where it is.  Holding an arrow stops at the end instead of flying past it.
+- Lists wrap around: **▲** on the first row goes to the last, and **▼** on the last goes back to the first.  That goes for channel lists, the guide, group lists, Movies and Shows categories, My media shelves and pop-up menus.  Holding an arrow stops at the end instead of flying past it.
 - **▲** at the top of a list never opens the menu by surprise.  **◀** or **Back** does.
 - **Leaving TiviBro:** press **Back** until the groups show on the home screen; it says **Press Back again to exit**, and one more **Back** closes the app.  The first screen works the same way.
 - In a confirmation ("Delete this playlist?"), **Cancel** is selected first, so a stray **OK** never deletes anything.
