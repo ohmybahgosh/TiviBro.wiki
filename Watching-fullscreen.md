@@ -14,6 +14,7 @@
   - *4:3*: shown 4:3 with bars at the sides.  *16:9*: for a 16:9 picture squashed into 4:3, which some channels send.
   - *21:9*: a 2.35:1 film with black bars above and below fills the screen; the sides are cropped.
   - *4:3 to 16:9*: a 4:3 picture, or a 4:3 picture with black bars at the sides, stretched out to fill a 16:9 screen.
+  - *Film shape…*: any other wide film inside the picture fills the screen, sides cropped: 1.85, 1.90 (IMAX), 2.00, 2.20, 2.39 (most wide films) or 2.76, or type your own (from 1.50 to 3.00, or like 64:27).
   - Each channel, movie and episode remembers its own choice; **Use this aspect for everything** makes it the default.  The shapes past Zoom need the picture to be scaled by TiviBro; with the TV player (Stream info says which player is in use) some TVs keep the picture as it was, and the menu says so.
 
 <p align="center"><a href="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/zap.mp4"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/media/zap.gif" width="100%" alt="Changing channels, info and the quick menu"></a></p>
