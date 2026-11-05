@@ -49,7 +49,7 @@ How channels start, how much video TiviBro holds, which player it uses, what it 
 | **Subtitle size** | Small · **Medium** · Large · Extra large | |
 | **Subtitle background** | **Outline** · See-through box · Black box | A box behind each line is easier to read over bright scenes. |
 | **Subtitle languages** | English and others, several at once | Under **Subtitles from OpenSubtitles**.  The languages **Find subtitles** looks for, your first one listed first. |
-| **Add your OpenSubtitles API key** | | Your free key from opensubtitles.com (Profile > API consumers).  Kept on this TV, out of backups.  Once saved the row reads **OpenSubtitles API key saved**; an empty key removes it. |
+| **Set up OpenSubtitles (step by step)** | | The free key from opensubtitles.com, step by step (see [Subtitles for movies and shows](Movies-and-shows)).  Kept on this TV, out of backups.  Once set up the row reads **OpenSubtitles API key saved**, to replace the key; an empty key removes it. |
 | **Sign in (optional)** | | Shows once a key is saved.  Your OpenSubtitles account: 20 downloads a day instead of 5.  Kept on this TV only.  In the phone app the username and then the password are asked on the phone. |
 | **Keep downloaded subtitles** | Off · 1 day · 3 days · **A week** | Under **Subtitles from OpenSubtitles**.  A movie or episode you come back to gets its subtitles and timing again, without another download.  Kept on this TV only. |
 | **Hold notices during movies** | **On** · Off | Watchlist finds and the like wait while a movie or episode plays full screen, and show when you stop or leave full screen.  Reminders you set still come on time. |

@@ -45,4 +45,4 @@ Actions you can give a button in the player: nothing, quick menu, channel guide 
 
 ---
 
-← [Settings: My media](Settings-My-media)  ·  [Home](Home)  ·  [Settings: Appearance and start screen](Settings-Appearance-and-start-screen) →
+← [Settings: API keys](Settings-API-keys)  ·  [Home](Home)  ·  [Settings: Appearance and start screen](Settings-Appearance-and-start-screen) →

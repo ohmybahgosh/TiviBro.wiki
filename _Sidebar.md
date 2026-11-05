@@ -35,6 +35,7 @@
 - [Settings: Reminders and watchlist](Settings-Reminders-and-watchlist)
 - [Settings: Playback](Settings-Playback)
 - [Settings: My media](Settings-My-media)
+- [Settings: API keys](Settings-API-keys)
 - [Settings: Remote and buttons](Settings-Remote-and-buttons)
 - [Settings: Appearance and start screen](Settings-Appearance-and-start-screen)
 - [Settings: Parental controls](Settings-Parental-controls)

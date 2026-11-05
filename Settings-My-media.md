@@ -21,4 +21,4 @@ Your own movie and TV show sources and their preferences.  The [My media](My-med
 
 ---
 
-← [Settings: Playback](Settings-Playback)  ·  [Home](Home)  ·  [Settings: Remote and buttons](Settings-Remote-and-buttons) →
+← [Settings: Playback](Settings-Playback)  ·  [Home](Home)  ·  [Settings: API keys](Settings-API-keys) →
