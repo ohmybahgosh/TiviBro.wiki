@@ -82,4 +82,4 @@ Playback contacts servers you add and their playback servers.  Fetching details 
 
 ---
 
-← [Movies on now](Movies-on-now)  ·  [Home](Home)  ·  [Search](Search) →
+← [TV series from TMDB](TV-series-from-TMDB)  ·  [Home](Home)  ·  [Search](Search) →

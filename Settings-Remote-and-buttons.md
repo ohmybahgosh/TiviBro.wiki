@@ -36,12 +36,12 @@ The buttons and their defaults:
 | **Blue** | Audio track | Settings | Settings |
 | **Play / Pause** | Play / pause | Watch fullscreen | Nothing |
 | **Stop** | Leave fullscreen | Stop the window | Nothing |
-| **⏪ Rewind** | Rewind (catch-up), else last channel | (fixed: earlier) | Nothing |
-| **⏩ Fast forward** | Nothing | (fixed: later) | Nothing |
-| **Info** | Show info panel | Options menu | Options menu |
+| **⏪ Rewind** | Rewind (catch-up), else last channel | (fixed: a screen earlier) | Nothing |
+| **⏩ Fast forward** | Nothing | (fixed: a screen later) | Nothing |
+| **Info** | Show info panel | About this show (a series), else Options menu | Options menu |
 | **Back** | (fixed: leaves fullscreen) | (fixed) | (fixed) |
 
-Actions you can give a button in the player: nothing, quick menu, channel guide over the video, info panel, options menu, next, previous or last channel, rewind, watch from start, play/pause, TV guide, search, Settings, leave fullscreen, add or remove favorite, open Favorites, open Recent channels, change the aspect, audio track, closed captions on or off, sleep timer and reconnect.  In the guide: nothing, watch fullscreen (the channel in the window, else the highlighted one), options menu, groups, jump to now, last channel, stop the window, Channels screen, search, Settings, the web editor, favorite, open Favorites or Recent channels, Movies and Shows.  On the Channels screen: nothing, options menu, last channel, TV guide, search, Settings, favorite, open Favorites, open Recent channels, Movies, Shows and play/pause.  Catch-up and movie playback keep fixed seek buttons so they always behave the same.
+Actions you can give a button in the player: nothing, quick menu, channel guide over the video, info panel, options menu, next, previous or last channel, rewind, watch from start, play/pause, TV guide, search, Settings, leave fullscreen, add or remove favorite, open Favorites, open Recent channels, change the aspect, audio track, closed captions on or off, sleep timer and reconnect.  In the guide: nothing, watch fullscreen (the channel in the window, else the highlighted one), options menu, about this show, groups, jump to now, jump to a day and time, last channel, stop the window, Channels screen, search, Settings, the web editor, favorite, open Favorites or Recent channels, Movies and Shows.  On the Channels screen: nothing, options menu, last channel, TV guide, search, Settings, favorite, open Favorites, open Recent channels, Movies, Shows and play/pause.  Catch-up and movie playback keep fixed seek buttons so they always behave the same.
 
 ---
 

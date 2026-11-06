@@ -19,6 +19,7 @@ Which screen TiviBro opens on, how the guide looks, colours, sizes and what's on
 | **Two-line programmes** | **On** · Off | Each programme's time under its title in the grid. |
 | **Dim past programmes** | **On** · Off | Programmes that already ended look dimmer. |
 | **Mark what's on now** | **Tint what has aired** · Colour and tint · Off | How the guide shows programmes airing right now: the part already aired tinted in your accent colour, a coloured cell with that tint, or nothing.  The time of day is a thin line in the accent colour with a marker in the time bar. |
+| **Colour by category** | On · **Off** | A coloured edge on movies, sports, news, kids and documentaries, from what your guide says each programme is, with what each colour means at the top right.  Guides that don't say leave programmes plain. |
 | **Channel names in the guide** | **On** · Off | Off shows logos only, leaving more room for programmes. |
 | **Two-line channel names** | On · **Off** | Long channel names wrap instead of being cut off. |
 | **Mark catch-up channels** | **On** · Off | Shows **↺** on channels and programmes you can replay. |

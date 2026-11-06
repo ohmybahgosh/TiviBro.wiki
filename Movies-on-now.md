@@ -2,7 +2,7 @@
 
 *On the TV*
 
-With your own free TMDB token saved (Settings > Guide > Movies in the guide, or Settings > My media), TiviBro finds the movies in your guide:
+With your own free TMDB token saved (Settings > Guide > Movies and series from TMDB, or Settings > My media), TiviBro finds the movies in your guide:
 
 - **In the guide:** a movie's details show its poster, and a line with the year, runtime, genres and TMDB rating.  When the guide says little about it, TMDB's plot is shown instead.  Movies in the grid say **Movie** next to their time.
 - **The Movies on now group,** near the top of the guide: the movies on now, most time left first, then the ones starting within the hour.  With none, it says so.
@@ -11,11 +11,6 @@ With your own free TMDB token saved (Settings > Guide > Movies in the guide, or 
 
 Which programmes are movies: the guide's own **Movie** category, a year in the title ("Bridesmaids (2011)") or "Movie:", anything 75 minutes or longer on a movie channel (HBO, Cinemax, Starz, TCM, a "Movies" group…), and other programmes 80 minutes to 4 hours long that aren't news, sport or a show.  TMDB has the last word: a movie of exactly that title (and year), and for the last kind also well known and not a TV series of the same name.  Only the programme titles (and years) go to TMDB, with your token.  Answers are kept on the TV for 30 days, so after the first day only a few titles an hour are looked up.  Turn it off with **Movie details from TMDB**, or just the group with **Show Movies on now** (Settings > Channels and groups).
 
-<p align="center">
-  <a href="https://tivibro.app/view/#tv-onnow"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-onnow.png" width="49%" alt="The Movies on now screen"></a>
-  <a href="https://tivibro.app/view/#tv-onnow-genre"><img src="https://github.com/ohmybahgosh/TiviBro/raw/main/docs/screenshots/tv-onnow-genre.png" width="49%" alt="A genre shelf"></a>
-</p>
-
 ---
 
-← [Movies and shows](Movies-and-shows)  ·  [Home](Home)  ·  [My media](My-media) →
+← [Movies and shows](Movies-and-shows)  ·  [Home](Home)  ·  [TV series from TMDB](TV-series-from-TMDB) →
