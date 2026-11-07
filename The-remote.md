@@ -12,7 +12,7 @@ TiviBro works with the standard LG remote and the Magic Remote.  With the Magic 
 | **Info** | Programme and channel options | Programme details |
 | **Hold Info** | | Buffer info: how many seconds are banked and, when the player reports it, the stream's speed.  No Info button (most Magic Remotes): **OK**, then **Stream info** |
 | **▲ ▼** | Move between channels | Channel up and down |
-| **◀ ▶** | Move through time (◀ on "now" opens the groups) | ◀ rewind or last channel, ▶ info |
+| **◀ ▶** | Move through time (◀ on "now" opens the groups; hold ◀ to look back) | ◀ rewind or last channel, ▶ info |
 | **CH + / CH −** | Page up and down | Channel up and down |
 | **⏪ ⏩** | Jump through time, into the past on catch-up channels | Skip in catch-up and movies |
 | **▶ Play** / **❙❙ Pause** | Watch the previewed channel fullscreen | Play only plays and Pause only pauses; a single Play/Pause button switches between them.  Live TV can be paused too. |
