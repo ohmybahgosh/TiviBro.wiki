@@ -5,6 +5,7 @@
 - [First start](First-start)
 
 **On the TV**
+- [Language](Language)
 - [The set-up tour](The-set-up-tour)
 - [Channel logos](Channel-logos)
 - [The remote](The-remote)
@@ -29,6 +30,7 @@
 - [Parental controls](Parental-controls)
 
 **Every setting**
+- [Settings: Language](Settings-Language)
 - [Settings: Playlists](Settings-Playlists)
 - [Settings: Guide](Settings-Guide)
 - [Settings: Channels and groups](Settings-Channels-and-groups)

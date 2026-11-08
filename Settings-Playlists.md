@@ -2,11 +2,6 @@
 
 *Every setting*
 
-Every option in **Settings**, section by section, in the order the TV lists them, with its choices and what it does.  The default is in **bold**.  Changes take effect straight away; nothing needs a restart.  The phone app's **Settings** tab has the same sections in the same order.
-
-On a row with a choice, **◀ ▶** change it (with the Magic Remote, click the **‹ ›** arrows).  **OK** opens a row that leads to a page (marked **›**) or runs an action.  **Back** goes up a page, then to the section list, then to the menu.
-
-
 Your playlists and how often their channel lists reload.  **OK** on a playlist opens its page.  The guide, names and channels of the first playlist have their own sections: [Guide](Settings-Guide), [Channel and group names](Settings-Channel-and-group-names) and [Channels and groups](Settings-Channels-and-groups).
 
 **Several playlists at once.**  Every playlist that is on is used at the same time, like TiviMate.  In the group column of the Channels screen and the guide, each playlist gets its own section: a heading with the playlist's name, and its groups under it.  Favorites, All channels, Recent, My teams and your own groups stay at the top and can hold channels from any playlist.  **Up** and **Down** step over the headings.  With one playlist on, nothing changes.
@@ -56,4 +51,4 @@ On a playlist's page:
 
 ---
 
-← [Parental controls](Parental-controls)  ·  [Home](Home)  ·  [Settings: Guide](Settings-Guide) →
+← [Settings: Language](Settings-Language)  ·  [Home](Home)  ·  [Settings: Guide](Settings-Guide) →

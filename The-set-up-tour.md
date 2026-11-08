@@ -55,4 +55,4 @@ Everything the tour hides stays one press away: Settings > Channels and groups, 
 
 ---
 
-← [First start](First-start)  ·  [Home](Home)  ·  [Channel logos](Channel-logos) →
+← [Language](Language)  ·  [Home](Home)  ·  [Channel logos](Channel-logos) →

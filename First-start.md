@@ -24,4 +24,4 @@ Restoring a backup onto a fresh TV, start to finish:
 
 ---
 
-[Home](Home)  ·  [The set-up tour](The-set-up-tour) →
+[Home](Home)  ·  [Language](Language) →

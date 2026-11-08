@@ -2,7 +2,7 @@
 
 *On the TV*
 
-**Blue** in the guide, or **Settings** in the menu.  On a row with a choice, the focused row shows **‹ ›**: **◀ ▶** change it.  Colour rows show a swatch of the colour.  Every option is explained, with its default, in [Every setting](Settings-Playlists).  The sections:
+**Blue** in the guide, or **Settings** in the menu.  On a row with a choice, the focused row shows **‹ ›**: **◀ ▶** change it.  Colour rows show a swatch of the colour.  Every option is explained, with its default, in [Every setting](Settings-Language).  The sections:
 
 | Section | What's in it |
 |---|---|
