@@ -18,7 +18,7 @@ A content filter that needs no PIN, and a 4-digit PIN for blocked channels and g
 | **PIN required for** | **Blocked channels** · Settings · Both | What the PIN guards. |
 | **Stay unlocked until the app restarts** | **On** · Off | On: after the PIN once, it isn't asked again until TiviBro restarts.  Off: asked every time. |
 | **Lock now** | | Locks again straight away. |
-| **Blocked in this playlist** | | Every blocked group and channel.  **OK** unblocks one. |
+| **Blocked in this playlist** | | Every blocked group and channel.  **OK** unblocks one.  More than three: a page of their own, **Blocked groups and channels ›**. |
 | **Remove PIN** | | Turns parental controls off (asks for the PIN). |
 
 Five wrong PINs in a row lock the PIN for 30 seconds.
