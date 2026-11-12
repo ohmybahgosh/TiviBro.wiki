@@ -12,6 +12,7 @@
 - [The guide](The-guide)
 - [Groups and the menu](Groups-and-the-menu)
 - [Watching fullscreen](Watching-fullscreen)
+- [DASH channels and protected channels](DASH-channels-and-protected-channels)
 - [Sound the TV can't play](Sound-the-TV-cant-play)
 - [Other versions of a channel](Other-versions-of-a-channel)
 - [Event channels: pay-per-view and sports passes](Event-channels-pay-per-view-and-sports-passes)

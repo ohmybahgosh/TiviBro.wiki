@@ -17,4 +17,4 @@ Live channels with sound the TV can't play are converted the same way, when the 
 
 ---
 
-← [Watching fullscreen](Watching-fullscreen)  ·  [Home](Home)  ·  [Other versions of a channel](Other-versions-of-a-channel) →
+← [DASH channels and protected channels](DASH-channels-and-protected-channels)  ·  [Home](Home)  ·  [Other versions of a channel](Other-versions-of-a-channel) →
