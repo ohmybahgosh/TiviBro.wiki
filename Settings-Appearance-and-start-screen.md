@@ -13,6 +13,7 @@ Which screen TiviBro opens on, how the guide looks, colours, sizes and what's on
 | Setting | Choices | What it does |
 |---|---|---|
 | **Start screen** | **Guide** · Channels screen | What TiviBro opens on, and where **Back** from other screens leads. |
+| **Clock** | **Automatic** · 12 hours (7:30pm) · 24 hours (19:30) | How times show everywhere in TiviBro.  Automatic follows the TV's region: 12 hours in the US, 24 hours in most of Europe. |
 | **Channels screen in the menu** | On · **Off** | The plain channel list (without the guide) in the side menu.  Off, **Green** in the guide still opens it.  Always there while TiviBro starts on it. |
 | **OK on a channel in the Guide** | **Preview first, then fullscreen** · Fullscreen right away | Under **The guide**.  Like TiviMate: the first **OK** plays the channel in the window, the second goes fullscreen.  Or go straight to fullscreen. |
 | **Guide row size** | **Normal** · Bigger · Biggest | A little taller rows with bigger channel names and titles (Biggest wraps long names to two lines).  For smaller TVs or reading from across the room; one channel fewer fits at once. |
