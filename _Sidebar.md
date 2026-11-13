@@ -38,6 +38,8 @@
 - [Settings: Channel and group names](Settings-Channel-and-group-names)
 - [Settings: Reminders and watchlist](Settings-Reminders-and-watchlist)
 - [Settings: Playback](Settings-Playback)
+- [Settings: Audio and subtitles](Settings-Audio-and-subtitles)
+- [Settings: Movies and shows](Settings-Movies-and-shows)
 - [Settings: My media](Settings-My-media)
 - [Settings: API keys](Settings-API-keys)
 - [Settings: Remote and buttons](Settings-Remote-and-buttons)

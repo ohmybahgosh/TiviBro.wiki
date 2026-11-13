@@ -17,17 +17,18 @@ Which groups show, in what order, the special groups (Recent, Favorites, My team
 | **Channel order** | **Playlist order** · Channel number · Name · Most watched | For provider groups and All channels.  Your own groups keep the order you set. |
 | **Group order** | **Playlist order** · Name | Groups you moved by hand stay where you put them. |
 | **Your groups first** | **On** · Off | Favorites and your own groups above the provider's groups. |
-| **Show All channels** | **On** · Off | The All channels group. |
-| **Show Recent channels** | **On** · Off | A group with the channels you watched lately. |
-| **Recent channels kept** | 10 · **20** · 30 · 50 | How many channels Recent remembers. |
-| **Show Favorites group** | **On** · Off | The Favorites group. |
+| **Groups in the list ›** | | A page with the special groups: which show (All channels, Recent, Favorites, Movies on now, Events by time, Recently added) and how, and what happens to groups your provider adds later.  The rows marked *(Groups in the list)* below are on it. |
+| **Show All channels** *(Groups in the list)* | **On** · Off | The All channels group. |
+| **Show Recent channels** *(Groups in the list)* | **On** · Off | A group with the channels you watched lately. |
+| **Recent channels kept** *(Groups in the list)* | 10 · **20** · 30 · 50 | How many channels Recent remembers. |
+| **Show Favorites group** *(Groups in the list)* | **On** · Off | The Favorites group. |
 | **My teams ›** | | The teams you follow, for the [My teams](My-teams) group: **Show the My teams group** (**On**), **Games starting within** (3 · **6** · 12 · 24 hours), **Remind me before their games** (**Off**), and a page for each league in your playlist to pick teams. |
-| **Show Movies on now** | **On** · Off | The [Movies on now](Movies-on-now) group.  Needs a TMDB token (Settings > Guide > Add TMDB API token). |
+| **Show Movies on now** *(Groups in the list)* | **On** · Off | The [Movies on now](Movies-on-now) group.  Needs a TMDB token (Settings > API keys). |
 | **Event channels ›** | **On** · Off | Pay-per-view and league pass channels whose names carry the game and its time, read into the guide (below). |
-| **Show Events by time** | **On** · Off | With event channels on: the group of events on now or starting in the next two weeks.  The same switch as **Events by time** in Event channels; brings the group back after **Turn off Events by time** in its menu. |
-| **Recently added channels** | Off · 3 days · **7 days** · 14 days | A **Recently added** group with the channels that are new in your playlist since it last loaded, newest first, and a **NEW** tag in the lists. |
-| **Groups your provider adds later** | **Show them** · Hide them | *Hide them* keeps a tidy list tidy after **Hide all groups**: new provider groups arrive hidden. |
-| **All channels includes hidden groups** | On · **Off** | Channels from groups you hid still appear in All channels. |
+| **Show Events by time** *(Groups in the list)* | **On** · Off | With event channels on: the group of events on now or starting in the next two weeks.  The same switch as **Events by time** in Event channels; brings the group back after **Turn off Events by time** in its menu. |
+| **Recently added channels** *(Groups in the list)* | Off · 3 days · **7 days** · 14 days | A **Recently added** group with the channels that are new in your playlist since it last loaded, newest first, and a **NEW** tag in the lists. |
+| **Groups your provider adds later** *(Groups in the list)* | **Show them** · Hide them | *Hide them* keeps a tidy list tidy after **Hide all groups**: new provider groups arrive hidden. |
+| **All channels includes hidden groups** *(Groups in the list)* | On · **Off** | Channels from groups you hid still appear in All channels. |
 | **Reset watch time** | | Clears the statistics behind *Most watched*. |
 | **New group…** | | Under **Your groups**.  Creates one of your own groups.  Then **Hold OK** on any channel and choose **Copy to group…**. |
 | **Your groups ›** | | A page with each of your groups: **OK** for Rename, Move up, Move down, Empty this group and Delete group (Favorites can't be renamed or deleted). |

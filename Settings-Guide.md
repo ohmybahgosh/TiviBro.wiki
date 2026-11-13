@@ -2,7 +2,7 @@
 
 *Every setting*
 
-Where the programme guide comes from, for the playlist in use, and the movies in it.  Each playlist's page under [Playlists](Settings-Playlists) has the same guide rows for that playlist.
+Where the programme guide comes from, for the playlist in use, and how it looks.  Each playlist's page under [Playlists](Settings-Playlists) has the same guide rows for that playlist.
 
 **How your guide is built.**  The page starts with the order TiviBro builds your guide in:
 
@@ -33,9 +33,15 @@ With public guides on, if the provider guide fails, the guide status says it is 
 | **Guide last loaded**, each source, **Channels with guide data** | (information) | When the guide loaded, how many channels and programmes each source gave, and how many of your channels have a guide. |
 | **Assign guide to channels without one** | | Lists channels with no guide (leaving out the ones with no guide wanted); pick one and search the guide for the right channel.  Also on any channel: **Hold OK > Assign guide…**. |
 | **Channels with no guide wanted ›** | | Shows once you have some: every channel you marked **No guide for this channel** on the TV, or **Ignore** in the web editor.  They are left out of guide matching and public fill-in, and don't say "No guide information".  **OK** on one (**Look again**) looks for a guide for it again. |
-| **Movie details from TMDB** | **On** · Off | Under **Movies and series from TMDB**.  With a TMDB token: posters and details for movies in the guide, the **Movie** tag, the [Movies on now](Movies-on-now) group and the Movies on now screen.  Only programme titles go to TMDB. |
-| **Series details from TMDB** | **On** · Off | Under **Movies and series from TMDB**.  With a TMDB token: a series' poster, network, genres and rating in the guide, each episode's own title and summary when the guide gives its season and episode, and what your provider leaves out on the Shows screen ([TV series from TMDB](TV-series-from-TMDB)).  Only a show's name and episode numbers go to TMDB. |
-| **Add TMDB API token** | Not set | Your own free TMDB API key or Read Access Token, the same one as in [Settings: My media](Settings-My-media).  Once saved the row reads **TMDB API token saved** (select it to replace it), with **Test TMDB token** and **Remove TMDB token** under it. |
+| **OK on a channel in the Guide** | **Preview first, then fullscreen** · Fullscreen right away | Under **How it looks**.  Like TiviMate: the first **OK** plays the channel in the window, the second goes fullscreen.  Or go straight to fullscreen. |
+| **Guide row size** | **Normal** · Bigger · Biggest | A little taller rows with bigger channel names and titles (Biggest wraps long names to two lines).  For smaller TVs or reading from across the room; one channel fewer fits at once. |
+| **Two-line programmes** | **On** · Off | Each programme's time under its title in the grid. |
+| **Dim past programmes** | **On** · Off | Programmes that already ended are an outline with quieter text, so past and still to come read differently at a glance. |
+| **Mark what's on now** | **Line and shade** · Line, shade and progress bar · Coloured cell, shade and bar | How the guide shows programmes airing right now.  As TiviMate draws it: the time of day is a thin line in a light shade of the accent colour, over the programmes, from a dot on the time bar, and each programme on now is a touch lighter up to the line.  It can also have a bar along the bottom for the part already aired, ending at the line, and a coloured cell. |
+| **Colour by category** | On · **Off** | A short coloured bar on movies, sports, news and kids' programmes, from what your guide says each programme is, or else from its title or what the channel plainly is (ESPN, CNN, Disney Junior), with what each colour means at the top right.  Anything else stays plain. |
+| **Channel names in the guide** | **On** · Off | Off shows logos only, leaving more room for programmes. |
+| **Two-line channel names** | On · **Off** | Long channel names wrap instead of being cut off. |
+| **Mark catch-up channels** | **On** · Off | Shows **↺** on channels and programmes you can replay. |
 
 ---
 

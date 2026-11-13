@@ -12,7 +12,7 @@ Your own movie and TV show sources and their preferences.  The [My media](My-med
 | **Edit on a computer** *(on the TV)* | | Shows a code for a computer or phone browser: the web editor's My media page, for typing server logins and fixing TV show episodes. |
 | **Rescan media sources** | | Same as Green on My media: scan every saved source for movies and episodes. |
 | **Fetch media details** | | Same as Yellow: look up details for movies, shows and the episodes you have, and refresh outdated language details. |
-| **Add TMDB API token** | Not set | Under **Preferences**.  Your own TMDB API key or Read Access Token, the same one as under [Settings: Guide](Settings-Guide).  Enter it on the TV, paste it in the phone app or the web editor.  Once saved the row reads **TMDB API token saved** (select it to replace it), with **Test TMDB token** and **Remove TMDB token** (saved movie details stay). |
+| **TMDB API token ›** | | Under **Preferences**.  Opens [API keys](Settings-API-keys), the one place the token lives: add, test or remove it there. |
 | **Sort movies by** | **Name (A–Z)** | Name, release date (newest first), or date added (newest first).  Movies and Favorites follow this choice; Continue watching stays ordered by recent playback.  Rescans preserve the date first added. |
 | **Sort TV shows by** | **Name (A–Z)** | Name, first aired (newest first), or date added (newest first).  TV shows and favorite shows follow it, on the TV and in the phone app; Continue watching stays ordered by recent playback. |
 | **Favorites also in lists** | **On** | On: a favorite movie or show is in **Favorites** and also in **Movies** or **TV shows**.  Off: it is only in **Favorites**. |
@@ -21,4 +21,4 @@ Your own movie and TV show sources and their preferences.  The [My media](My-med
 
 ---
 
-← [Settings: Playback](Settings-Playback)  ·  [Home](Home)  ·  [Settings: API keys](Settings-API-keys) →
+← [Settings: Movies and shows](Settings-Movies-and-shows)  ·  [Home](Home)  ·  [Settings: API keys](Settings-API-keys) →
