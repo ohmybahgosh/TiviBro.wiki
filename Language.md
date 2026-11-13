@@ -2,7 +2,7 @@
 
 *On the TV*
 
-TiviBro shows in your TV's own language: the language of the TV's menus (on webOS, the TV's **Menu Language** setting), read when TiviBro starts and again whenever you change it on the TV.  English, Spanish (Latin American, and Spain's), Portuguese (Brazil) and Russian are in so far.  Spanish and Russian are new: the menus, the side menu, Settings' sections and most of their rows are translated, and anything not translated yet shows in English.  A TV in a language TiviBro doesn't have yet gets English.
+TiviBro shows in your TV's own language: the language of the TV's menus (on webOS, the TV's **Menu Language** setting), read when TiviBro starts and again whenever you change it on the TV.  English, Spanish (Latin American, and Spain's), Portuguese (Brazil's, and Portugal's) and Russian are in so far.  Spanish and Russian are new: the menus, the side menu, Settings' sections and most of their rows are translated, and anything not translated yet shows in English.  A TV in a language TiviBro doesn't have yet gets English.
 
 If it picked the wrong one, choose another:
 

@@ -8,7 +8,7 @@ On a row with a choice, **◀ ▶** change it (with the Magic Remote, click the 
 
 
 - **Automatic: the TV's language** (default): the language of the TV's menus.  The line under it says which that is.
-- **English**, **Español**, **Español (España)**, **Português (Brasil)**, **Русский**: TiviBro in that language, whatever the TV is set to.  **Español** is Latin American Spanish; **Español (España)** is the same with Spain's words (ordenador, mando a distancia, en directo, pulsa).  A TV set to Spain's Spanish gets it automatically.
+- **English**, **Español**, **Español (España)**, **Português (Brasil)**, **Português (Portugal)**, **Русский**: TiviBro in that language, whatever the TV is set to.  **Español** is Latin American Spanish; **Español (España)** is the same with Spain's words (ordenador, mando a distancia, en directo, pulsa).  A TV set to Spain's Spanish gets it automatically.  **Português (Portugal)** is the Brazilian translation with Portugal's words (ecrã, telemóvel, Definições, "A carregar"), and a TV set to Portugal's Portuguese gets it.
 
 See [Language](Language).
 
