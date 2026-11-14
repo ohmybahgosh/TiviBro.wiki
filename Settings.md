@@ -2,7 +2,7 @@
 
 *On the TV*
 
-**Blue** in the guide, or **Settings** in the menu.  On a row with a choice, the focused row shows **‹ ›**: **◀ ▶** change it.  Colour rows show a swatch of the colour.  Every option is explained, with its default, in [Every setting](Settings-Language).  The sections:
+**Blue** in the guide, or **Settings** in the menu.  The channel you're watching keeps playing in the top corner, with what's on beside it, and the settings sit below it at full width (on a TV short of memory it stops for a channel list or guide reload, and it always stops for the set-up screen, the tour and the speed test).  **Yellow** searches every setting: type a word ("subtitle", "clock", "DNS") and pick one to go straight to it.  On a row with a choice, the focused row shows **‹ ›**: **◀ ▶** change it.  Colour rows show a swatch of the colour.  Every option is explained, with its default, in [Every setting](Settings-Language).  The sections:
 
 | Section | What's in it |
 |---|---|
