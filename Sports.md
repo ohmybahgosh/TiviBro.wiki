@@ -1,0 +1,20 @@
+<!-- Generated from docs/USER-GUIDE.md by scripts/wiki/build.js.  Edit the guide, not this page. -->
+
+*On the TV*
+
+**Sports** in the menu shows today's games with their scores and the teams' logos, from ESPN, and which of your channels has each one.
+
+- **My teams** comes first: the games of the teams you follow this week, on now first.  Then **Live now**, every game being played, then a row for each league (today's games, or tomorrow's when it has none today).
+- Each card has the two teams with their records (and rankings in college), the score and the clock, or when it starts, and the channel it's on.  A game none of your channels has says so, with the network that shows it.
+- Channels come from your guide (a programme naming the two teams around the start, event channels and league passes included, the way My teams finds them) and from the national sports networks by name (ESPN, FS1, NFL Network, NHL Network and others).
+- **OK** (or **Red**, or **Info**) opens the game's page (below).  **Hold OK** asks: a reminder, for a game that hasn't started, or watch it now on one of your channels that has it.  **Yellow** sets a reminder, **Green** follows one of the two teams, **Blue** picks the leagues: NFL, college football, NBA, college basketball, WNBA, NHL, MLB, MLS, the Premier League, the Champions League and Formula 1.
+- **The game's page**: the score in the two teams' colours, then **Watch on** your best channel, **Remind me**, **Follow**, and **Hide** or **Show** the score.  Under them the box score by quarter, period or inning with each team's leaders, every channel of yours that has the game (▼ to them, OK watches), and the standings of the teams' division or conference.  **Back** from a game you watched from its page comes back to the page, and Back from the page to the same game on Sports.
+- Scores update every 30 seconds while a game is live, and only while the screen is open.  Turn the screen off in **Settings > Channels and groups > My teams > Sports in the menu**.
+
+**In the phone app:** a **Sports** tab with the same rows; tap a game for its score, box score, leaders, standings and the TV's channels with it, then **Watch on TV**, **Remind me** or **Follow**.
+
+**While you watch.**  When a team you follow is playing and you're watching something else full screen (a movie, another game), its **score** sits in the top corner, kept up to date; several take turns.  It isn't shown for the game you're watching, since the broadcast has its own.  **Alerts for my teams**: a close game near the end ("Pistons trail Raptors 102 to 105, 2:10 4th") asks whether to switch to it, wherever you are in TiviBro, and a final score says so.  **Hide scores** (Settings > Channels and groups > My teams, or a game's page) keeps a team's scores out of Sports, the corner and alerts until you show that game, for a game you recorded or will watch later.  Each is a switch on the My teams page.
+
+---
+
+← [My teams](My-teams)  ·  [Home](Home)  ·  [Catch-up](Catch-up) →
