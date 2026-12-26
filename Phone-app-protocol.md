@@ -24,6 +24,8 @@ On the TV: **Settings > Phone app and web editor > Pair the TiviBro app**.  The 
 https://tivibro.app/pair#v=1&h=<ip>:<port>&id=<tv id>&c=<code>&n=<tv name>
 ```
 
+`h` is the address the TV thinks is its home network's.  When nothing answers there, or `/v1/hello` gives another `id`, look for the TV by its `id` with discovery and pair at the address that answers.
+
 Everything is after the `#`, so a phone camera opening it never sends the code to tivibro.app.  The page there opens the app when it is installed.
 
 The code never crosses the network:
@@ -52,8 +54,8 @@ The TV refuses a time more than 5 minutes off (`clock`, with its `now`), a nonce
 
 | Call | Answer |
 |---|---|
-| `GET /v1/info` | name, `model`, `webos`, `version`, `mac` and `macs` (for Wake-on-LAN), `wol` (Turn on via Wi-Fi), `bt` (the TV's Bluetooth address) and `woble` (its Bluetooth advertising setting is on) for waking over Bluetooth, `ips`, `tivibro: { open, visible, editor }`, `device` (`tv` for an LG TV, `box` for an Android TV box, whose remote the phone's matches) |
-| `POST /v1/open` | opens TiviBro on the TV |
+| `GET /v1/info` | name, `model`, `webos`, `version`, `mac` and `macs` (for Wake-on-LAN), `wol` (Turn on via Wi-Fi), `bt` (the TV's Bluetooth address) and `woble` (its Bluetooth advertising setting is on) for waking over Bluetooth, `ips`, `tivibro: { open, visible, editor }`, `power` (when known: `Active`, `Screen Off` or `Screen Saver` is on, anything else, such as `Active Standby`, is off, though it still answers), `off` (`POST /v1/power` can turn it off: not a box), `device` (`tv` for an LG TV, `box` for an Android TV box, whose remote the phone's matches) |
+| `POST /v1/open` | opens TiviBro on the TV; wakes an Android TV box that is asleep.  On a box behind another app it needs **Display over other apps** allowed for TiviBro |
 | `POST /v1/editor` | `{ "state": "ready", "url" }`: the web editor, signed in for this phone (open it in a WebView).  `starting`: TiviBro is opening or starting it; ask again every two seconds. |
 | `POST /v1/forget` | removes this phone from the TV |
 
